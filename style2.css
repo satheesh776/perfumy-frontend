@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    min-height: 800px;
+    border: 8px solid #000000;
+    gap:20px;
+   
+}
+
+
+.box{
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    font-size: 40pt;
+}
